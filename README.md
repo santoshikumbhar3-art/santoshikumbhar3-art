@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/santoshikumbhar3-art/santoshikumbhar3-art/main/hero-banner.svg" width="100%" />
 
-<br/>
+<br/
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=1100&color=F9A8D4&center=true&vCenter=true&width=480&height=30&lines=Full+Stack+Web+Developer;React+%26+Node.js+Engineer;Open+Source+Contributor" />
 
